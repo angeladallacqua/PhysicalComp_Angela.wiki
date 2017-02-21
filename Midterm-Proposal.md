@@ -19,4 +19,4 @@ get coding done for the led lights dimming/motor rotating by end of Thursday = 2
 Figure out aesthetic of flashlight and get it done on that weekend.
 Continue working and testing flashlight and how it would be made after the coding.
 
-![](https://www.flickr.com/photos/148356983@N06/shares/322T90)
+![](https://68.media.tumblr.com/2a3c678cf31eb8762410eeef82161b3a/tumblr_olppd3Z6961w6zv6so1_1280.jpg)
