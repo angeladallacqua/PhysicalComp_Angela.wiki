@@ -27,6 +27,6 @@ Figure out aesthetic of flashlight and get it done on that weekend.
 Continue working and testing flashlight and how it would be made after the coding.
 
 Sketches:
-
+![](https://68.media.tumblr.com/e6091f57894d71a6f9a4a166dc5bdd1e/tumblr_olstc1lKtm1w6zv6so1_1280.jpg)
 
 
