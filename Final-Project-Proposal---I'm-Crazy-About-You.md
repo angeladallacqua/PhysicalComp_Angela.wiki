@@ -26,14 +26,16 @@ Techniques that I Know:
 
 Techniques that I Don't Know:
 * Positioning the IR/Motion Sensors in code with Sound Board (my own testing)
-* How to use a motion sensor/ brush up on IR sensor [https://create.arduino.cc/projecthub/user1056353507/motion-sensor-2dc8a5](motion sensor in arduino)
-* brush up on stepper motors [https://www.arduino.cc/en/reference/stepper](stepper motors in arduino)
-
+* How to use a motion sensor/ brush up on IR sensor [motion sensor in arduino](https://create.arduino.cc/projecthub/user1056353507/motion-sensor-2dc8a5)
+* brush up on stepper motors [stepper motors in arduino](https://www.arduino.cc/en/reference/stepper)
 
 Research on Similar Ideas:
-* [http://www.halloweenforum.com/halloween-props/100566-spinning-head-prop-doll-room.html](prop doll)
-* [http://www.hauntforum.com/showthread.php?t=41870](prop doll 2)
+* [prop doll](http://www.halloweenforum.com/halloween-props/100566-spinning-head-prop-doll-room.html)
+* [prop doll 2](http://www.hauntforum.com/showthread.php?t=41870)
+
 Overall I realized that a spinning doll head was mainly used for prop ideas and also just for halloween. My concept is different since it has a sort of forced narrative on when the spinning would occur and if she actually likes you - giving her personality. 
 
-
-
+Calendar: 
+* April 10th Week: Order all materials and work on whatever comes first in mail.
+* April 17th Week: Have the Sound Board done, Stepper Motor, Motion/IR sensor, Pressure Sensor, & put it together in one sketch
+* April 27th Week: Work one the aesthetic- the box, the doll parts, paint, make sure motor fits good on head
