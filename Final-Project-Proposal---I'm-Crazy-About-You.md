@@ -19,6 +19,9 @@ Concept:
 * _I'm Crazy About You_ is an interactive art work where Bella decides if she likes you or not. In view is Bella's head resting on her enclosure. Her arms and legs would be sticking out of the box as if the box is her torso. In the Conjuring movie, the two characters explained that there are three steps to possession; infestation, oppression, and possession. Therefore, three pressure sensors will be on the floor each representing the steps, (the sensor would probably be hidden with a footprint, not entirely decided yet). For the first two steps, I wanted to give the audience a feeling of curiosity/suspense, so the doll would say something for each step, except for the last step, in which if she likes you, her head will start spinning. If she doesn't, she'll tell you to "go away" or something along those lines. Before taking your steps, an IR sensor or motion sensor would detect if you are passing by/near her, so if you are she'll tell you to "come closer."
 
 
+![](https://68.media.tumblr.com/ce5cc4f6701e70e54c869dfd5ff5857d/tumblr_oo61biWEGD1w6zv6so1_1280.jpg)
+
+
 Techniques that I Know:
 * How to use the Sound Board
 * How to position the Sound Board in Arduino in order for it to work properly in the code
