@@ -7,7 +7,7 @@
 ![](https://68.media.tumblr.com/d2be01c2ec85db4288dc7f4a29afac08/tumblr_optmsdwIeD1w6zv6so1_1280.jpg)
 
 Link to see a video on how it works:
-* [https://youtu.be/Ux9jHfREhPg](I'm Crazy About You )
+* [I'm Crazy About You](https://youtu.be/Ux9jHfREhPg)
 * [I'm Crazy About You Close Up](https://youtu.be/401Pc1dN-cA)
 
 The Code that made it all happen:
